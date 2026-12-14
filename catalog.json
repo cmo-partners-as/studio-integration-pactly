@@ -1,0 +1,9 @@
+{
+  "slug": "pactly",
+  "name": "Pactly e-signatures",
+  "category": "signing",
+  "summary": "Send a PDF agreement for electronic signature with BankID, MitID or FTN through Pactly.",
+  "usedIn": ["Pactly"],
+  "deployable": false,
+  "cta": "https://pactly.no/"
+}
