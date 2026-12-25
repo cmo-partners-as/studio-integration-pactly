@@ -1,0 +1,10 @@
+{
+  "name": "studio-integration-pactly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Send agreements for electronic signing through Pactly, by MCP or API",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test/*.test.js" }
+}

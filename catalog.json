@@ -2,8 +2,11 @@
   "slug": "pactly",
   "name": "Pactly e-signatures",
   "category": "signing",
-  "summary": "Send a PDF agreement for electronic signature with BankID, MitID or FTN through Pactly.",
+  "summary": "Your app or AI agent sends an agreement for signing by MCP or API. Signers use BankID, MitID or FTN.",
   "usedIn": ["Pactly"],
+  "language": "Node.js",
+  "needs": ["PACTLY_API_KEY", "PACTLY_WEBHOOK_SECRET"],
   "deployable": false,
-  "cta": "https://pactly.no/"
+  "mcp": "https://sign.pactly.eu/mcp",
+  "cta": "https://sign.pactly.eu/developers"
 }
